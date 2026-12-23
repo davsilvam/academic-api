@@ -1,5 +1,8 @@
 # Academic API
 
+> [!NOTE]
+> Projeto de estudo de dezembro de 2023 e janeiro de 2024, arquivado e sem manutenção. Não use em produção.
+
 ## :bookmark: **Sumário**
 - [Sobre o Projeto](#mortar_board-sobre-o-projeto)
 - [Rotas do Projeto](#file_folder-rotas-do-projeto)
@@ -123,6 +126,6 @@ Esse projeto está sob a [licença MIT](https://github.com/davsilvam/academic-ap
 
 Feito com 🤍 e ☕ por <a href="https://www.linkedin.com/in/davsilvam/">David Silva</a>.
 
-> [Portfólio](https://davidsilvam.vercel.app) &nbsp;&middot;&nbsp;
+> [Portfólio](https://davsilvam.com.br) &nbsp;&middot;&nbsp;
 > GitHub [@davsilvam](https://github.com/davsilvam) &nbsp;&middot;&nbsp;
 > Instagram [@davsilvam_](https://www.instagram.com/davsilvam_/)
